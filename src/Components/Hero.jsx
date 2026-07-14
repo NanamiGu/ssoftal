@@ -1,4 +1,4 @@
-import img from "../assets/Hero2.png"
+import img from "../assets/Hero2.webp"
 import CounterCard from "./CounterCard"
 
 const stats = [
