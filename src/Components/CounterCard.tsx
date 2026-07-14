@@ -56,17 +56,17 @@ const CounterCard = ({
   return (
     <div
       ref={ref}
-      className={`flex min-h-24 flex-col justify-between gap-1.5 p-5 text-center text-white/90 sm:min-h-28 sm:p-6 `}
+      className={`flex min-h-24 flex-col justify-between gap-1.5 p-4 text-center text-white/90 sm:min-h-28 sm:p-6 ${className ?? ""}`}
     >
       {icon && (
         <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center text-white ring-1 ring-inset ring-emerald-400/20">
           {icon}
         </div>
       )}
-      <p className="mb-0 text-4xl font-bold leading-none tabular-nums text-white lg:text-5xl">
+      <p className="mb-0 text-3xl font-bold leading-none tabular-nums text-white sm:text-4xl lg:text-5xl">
         {prefix}{value.toLocaleString()}{suffix}
       </p>
-      <p className="text-lg font-medium text-white/90">{label}</p>
+      <p className="text-sm font-medium text-white/90 sm:text-lg">{label}</p>
     </div>
   );
 };

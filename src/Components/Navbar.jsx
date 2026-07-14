@@ -77,7 +77,7 @@ function Navbar() {
             className="mt-2 rounded-xl bg-emerald-500 px-4 py-3 text-center text-base font-semibold text-slate-950 transition hover:bg-emerald-400"
             onClick={() => setIsMenuOpen(false)}
           >
-            Get Started
+            Book a Demo
           </a>
         </div>
       </div>
