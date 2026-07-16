@@ -1,19 +1,23 @@
 import img from "../assets/Hero2.webp"
 import CounterCard from "./CounterCard"
-
-const stats = [
-  { label: "Years", target: 16, suffix: "+" },
-  { label: "Organizations", target: 410, suffix: "+" },
-  { label: "GestCom Clients", target: 300, suffix: "+" },
-  { label: "Educational Institutions", target: 110, suffix: "+" },
-]
+import { useTranslation } from "react-i18next"
 
 function Hero() {
+    const { t } = useTranslation("home")
+
+    const stats = [
+      { label: t("hero.stats.years"), target: 16, suffix: "+" },
+      { label: t("hero.stats.organizations"), target: 410, suffix: "+" },
+      { label: t("hero.stats.gestcomClients"), target: 300, suffix: "+" },
+      { label: t("hero.stats.educationalInstitutions"), target: 110, suffix: "+" },
+    ]
+
     return (
         <>
         <section
           id="home"
-          className="relative overflow-hidden h-screen w-full bg-[url('Hero2.webp')] bg-cover bg-center bg-no-repeat"
+          className="relative h-screen w-full overflow-hidden bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: `url(${img})` }}
         >
   
           <div className="absolute inset-0 bg-slate-950/70" />
@@ -21,11 +25,11 @@ function Hero() {
           <div className="relative z-10 flex items-center px-8 py-6 md:px-12 md:py-10 lg:px-16 lg:py-12">
             <div className="max-w-2xl px-8 py-3 text-center sm:text-left md:px-10 md:py-5">
               <h2 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-5xl">
-                Reliable Software Solutions for Smarter Business Management
+                {t("hero.title")}
               </h2>
 
               <p className="mt-5 text-gray-200 md:mt-6 md:text-lg">
-                SOFTEL helps businesses and educational institutions automate operations, improve visibility, and make faster decisions through reliable management software.
+                {t("hero.description")}
               </p>
 
               <div className="mt-4  md:mt-7">
@@ -33,7 +37,7 @@ function Hero() {
                   href="#contact"
                   className="inline-flex w-full items-center justify-center rounded-full bg-emerald-600 px-8 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-950/30 transition hover:-translate-y-0.5 hover:bg-emerald-700 focus:ring-2 focus:ring-yellow-400 focus:outline-hidden sm:w-auto"
                 >
-                 Book a Demo
+                 {t("cta.bookDemo")}
                 </a>
               </div>
             </div>

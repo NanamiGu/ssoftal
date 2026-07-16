@@ -1,0 +1,25 @@
+{
+  "brandLogoAlt": "SOFTAL logo",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "menu": {
+    "toggle": "Toggle navigation menu"
+  },
+  "cta": {
+    "bookDemo": "Book a Demo"
+  },
+  "hero": {
+    "title": "Reliable Software Solutions for Smarter Business Management",
+    "description": "SOFTAL helps businesses and educational institutions automate operations, improve visibility, and make faster decisions through reliable management software.",
+    "stats": {
+      "years": "Years",
+      "organizations": "Organizations",
+      "gestcomClients": "GestCom Clients",
+      "educationalInstitutions": "Educational Institutions"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "brandLogoAlt": "Logo SOFTAL",
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "menu": {
+    "toggle": "Basculer le menu de navigation"
+  },
+  "cta": {
+    "bookDemo": "Demander une démo"
+  },
+  "hero": {
+    "title": "Des solutions logicielles fiables pour une gestion d'entreprise plus intelligente",
+    "description": "SOFTAL aide les entreprises et les établissements d'enseignement à automatiser leurs opérations, à améliorer leur visibilité et à prendre des décisions plus rapides grâce à un logiciel de gestion fiable.",
+    "stats": {
+      "years": "Années",
+      "organizations": "Organisations",
+      "gestcomClients": "Clients GestCom",
+      "educationalInstitutions": "Établissements d'enseignement"
+    }
+  }
+}
